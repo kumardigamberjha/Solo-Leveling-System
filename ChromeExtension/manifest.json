@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Solo Leveling Points Extractor",
+    "description": "This will extract points from Gemini Response each time gemini generate a response then it get the required data and send to the backend with post/ put method",
+    "version": "1.0.0",
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": "logo.png"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://*/*",
+        "http://*/*"
+    ],
+
+    "content_scripts": [
+    {
+      "matches": ["https://codingindia.co.in/*", "https://gemini.google.com/*"],
+      "js": ["js/content.js"]
+    }
+  ]
+}

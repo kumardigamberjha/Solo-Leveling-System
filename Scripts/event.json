@@ -1,0 +1,272 @@
+[
+    {
+        "id": 90059,
+        "timestamp": "2026-06-24T15:16:15.654000+00:00",
+        "duration": 157.347,
+        "data": {
+            "app": "google-chrome",
+            "title": "Data model - Google Chrome"
+        }
+    },
+    {
+        "id": 90058,
+        "timestamp": "2026-06-24T15:16:11.408000+00:00",
+        "duration": 3.177,
+        "data": {
+            "app": "google-chrome",
+            "title": "Architecture - Google Chrome"
+        }
+    },
+    {
+        "id": 90057,
+        "timestamp": "2026-06-24T15:14:59.605000+00:00",
+        "duration": 70.73,
+        "data": {
+            "app": "google-chrome",
+            "title": "Digamber Jha's Job Search Strategy - Google Gemini - Google Chrome"
+        }
+    },
+    {
+        "id": 90056,
+        "timestamp": "2026-06-24T15:12:42.503000+00:00",
+        "duration": 136.032,
+        "data": {
+            "app": "google-chrome",
+            "title": "Architecture - Google Chrome"
+        }
+    },
+    {
+        "id": 90055,
+        "timestamp": "2026-06-24T15:11:47.854000+00:00",
+        "duration": 53.581,
+        "data": {
+            "app": "google-chrome",
+            "title": "Watchers - Google Chrome"
+        }
+    },
+    {
+        "id": 90054,
+        "timestamp": "2026-06-24T15:09:04.936000+00:00",
+        "duration": 161.841,
+        "data": {
+            "app": "google-chrome",
+            "title": "Architecture - Google Chrome"
+        }
+    },
+    {
+        "id": 90053,
+        "timestamp": "2026-06-24T15:08:08.253000+00:00",
+        "duration": 55.605,
+        "data": {
+            "app": "google-chrome",
+            "title": "CLI Usage - Google Chrome"
+        }
+    },
+    {
+        "id": 90052,
+        "timestamp": "2026-06-24T15:08:02.944000+00:00",
+        "duration": 4.234,
+        "data": {
+            "app": "google-chrome",
+            "title": "Migrating - Google Chrome"
+        }
+    },
+    {
+        "id": 90051,
+        "timestamp": "2026-06-24T15:08:01.916000+00:00",
+        "duration": 0.0,
+        "data": {
+            "app": "google-chrome",
+            "title": "Quickstart \u2014 Requests 2.34.2 documentation - Google Chrome"
+        }
+    },
+    {
+        "id": 90050,
+        "timestamp": "2026-06-24T15:07:59.816000+00:00",
+        "duration": 1.029,
+        "data": {
+            "app": "google-chrome",
+            "title": "why aw switching to rust instead of pythoin - Google Search - Google Chrome"
+        }
+    },
+    {
+        "id": 90049,
+        "timestamp": "2026-06-24T15:05:31.309000+00:00",
+        "duration": 147.44,
+        "data": {
+            "app": "google-chrome",
+            "title": "Digamber Jha's Job Search Strategy - Google Gemini - Google Chrome"
+        }
+    },
+    {
+        "id": 90048,
+        "timestamp": "2026-06-24T15:03:55.969000+00:00",
+        "duration": 94.269,
+        "data": {
+            "app": "google-chrome",
+            "title": "why aw switching to rust instead of pythoin - Google Search - Google Chrome"
+        }
+    },
+    {
+        "id": 90047,
+        "timestamp": "2026-06-24T15:03:43.127000+00:00",
+        "duration": 11.757,
+        "data": {
+            "app": "google-chrome",
+            "title": "New Tab - Google Chrome"
+        }
+    },
+    {
+        "id": 90046,
+        "timestamp": "2026-06-24T15:02:16.305000+00:00",
+        "duration": 85.747,
+        "data": {
+            "app": "google-chrome",
+            "title": "Migrating - Google Chrome"
+        }
+    },
+    {
+        "id": 90045,
+        "timestamp": "2026-06-24T15:02:12.061000+00:00",
+        "duration": 3.172,
+        "data": {
+            "app": "google-chrome",
+            "title": "Syncing - Google Chrome"
+        }
+    },
+    {
+        "id": 90044,
+        "timestamp": "2026-06-24T14:59:23.753000+00:00",
+        "duration": 167.233,
+        "data": {
+            "app": "google-chrome",
+            "title": "Watchers - Google Chrome"
+        }
+    },
+    {
+        "id": 90043,
+        "timestamp": "2026-06-24T14:59:22.724000+00:00",
+        "duration": 0.0,
+        "data": {
+            "app": "google-chrome",
+            "title": "Quickstart \u2014 Requests 2.34.2 documentation - Google Chrome"
+        }
+    },
+    {
+        "id": 90042,
+        "timestamp": "2026-06-24T14:59:19.571000+00:00",
+        "duration": 2.095,
+        "data": {
+            "app": "google-chrome",
+            "title": "(82) WhatsApp Business - Google Chrome"
+        }
+    },
+    {
+        "id": 90041,
+        "timestamp": "2026-06-24T14:58:03.506000+00:00",
+        "duration": 74.989,
+        "data": {
+            "app": "google-chrome",
+            "title": "Watchers - Google Chrome"
+        }
+    },
+    {
+        "id": 90040,
+        "timestamp": "2026-06-24T14:56:15.573000+00:00",
+        "duration": 106.852,
+        "data": {
+            "app": "google-chrome",
+            "title": "Categorization - Google Chrome"
+        }
+    },
+    {
+        "id": 90039,
+        "timestamp": "2026-06-24T14:56:13.486000+00:00",
+        "duration": 1.021,
+        "data": {
+            "app": "google-chrome",
+            "title": "what is rescue time ? - Google Search - Google Chrome"
+        }
+    },
+    {
+        "id": 90038,
+        "timestamp": "2026-06-24T14:56:11.392000+00:00",
+        "duration": 1.018,
+        "data": {
+            "app": "google-chrome",
+            "title": "Account Information - Google Chrome"
+        }
+    },
+    {
+        "id": 90037,
+        "timestamp": "2026-06-24T14:56:09.293000+00:00",
+        "duration": 1.029,
+        "data": {
+            "app": "google-chrome",
+            "title": "Inbox (23,625) - digamber1011@gmail.com - Gmail - Google Chrome"
+        }
+    },
+    {
+        "id": 90036,
+        "timestamp": "2026-06-24T14:56:08.256000+00:00",
+        "duration": 0.0,
+        "data": {
+            "app": "code",
+            "title": "aw-watcher.py - Solo Leveling - Visual Studio Code"
+        }
+    },
+    {
+        "id": 90035,
+        "timestamp": "2026-06-24T14:56:05.080000+00:00",
+        "duration": 2.095,
+        "data": {
+            "app": "google-chrome",
+            "title": "Inbox (23,625) - digamber1011@gmail.com - Gmail - Google Chrome"
+        }
+    },
+    {
+        "id": 90034,
+        "timestamp": "2026-06-24T14:53:31.970000+00:00",
+        "duration": 152.034,
+        "data": {
+            "app": "google-chrome",
+            "title": "ActivityWatch - Google Chrome"
+        }
+    },
+    {
+        "id": 90033,
+        "timestamp": "2026-06-24T14:53:30.941000+00:00",
+        "duration": 0.0,
+        "data": {
+            "app": "code",
+            "title": "aw-watcher.py - Solo Leveling - Visual Studio Code"
+        }
+    },
+    {
+        "id": 90032,
+        "timestamp": "2026-06-24T14:53:07.378000+00:00",
+        "duration": 22.496,
+        "data": {
+            "app": "google-chrome",
+            "title": "ActivityWatch - Google Chrome"
+        }
+    },
+    {
+        "id": 90031,
+        "timestamp": "2026-06-24T14:51:29.755000+00:00",
+        "duration": 96.55,
+        "data": {
+            "app": "google-chrome",
+            "title": "Categorization - Google Chrome"
+        }
+    },
+    {
+        "id": 90030,
+        "timestamp": "2026-06-24T14:50:07.320000+00:00",
+        "duration": 81.358,
+        "data": {
+            "app": "google-chrome",
+            "title": "Filtering data - Google Chrome"
+        }
+    }
+]
